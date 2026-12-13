@@ -1,12 +1,12 @@
 {
   "repository": "ModernMail/modern-mail",
-  "commit": "06e6d8397bbb9a6619a6338731e09f48b112ce08",
+  "commit": "ca83d766c835c3289db3c3f480d1cb39f37c6b32",
   "files": {
     "LICENSE": "b493420382c3c492d414275f9a9a03aeb020959d64bc1bbf68dce9b6eec657fa",
     "README.md": "50095692f620ee47f1bc5e488292b87c5144a69baed3c01051a877f79e460a82",
     "anthropic/.claude-plugin/plugin.json": "ca4ff07ac3bdf92a5e86877435cb95fcb598a6ea6605de5625da1b55e7085361",
     "anthropic/.mcp.json": "3b7f299a4d93f3e26b25b393d7c363fb106138fce99d98df91bbfea6aa15863e",
-    "anthropic/README.md": "f7da64a7825c0a4f0b93eae62176702033a23bba01c1837cf38fcd9ab2d5e558",
+    "anthropic/README.md": "1dff8a8a466d54cd742b1c4f5b4d3a23b890fb78c5275589f96077ffa1c44016",
     "anthropic/commands/write-letter.md": "ac46246e1f03a462ca2ebdde87ff9b137a056ece584cca6455f1b48e33371406",
     "openai/assets/icon.png": "50c287b468239cce38852b98950430882bb6ebaf03e29529c0bc199b88a1f617",
     "openai/mcp-auth.json": "ffa456c46000bd349b416865c33c0da33a0661900516e8d95d759700883b4499",

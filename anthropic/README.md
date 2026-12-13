@@ -18,9 +18,9 @@ The plugin prepares drafts; it does not purchase postage, submit orders, print, 
 
 The plugin sends requested letter copy, recipient details, card choices, and record identifiers to your Modern Mail account through https://mcp.modernmailapp.com. The Markdown/JSON package itself has no independent storage or telemetry. Modern Mail and Claude handle service-side data under their respective policies. Do not include credentials in prompts or package files.
 
-## Release status
+## Status
 
-Preparation draft, not submitted or published. Licensing, public documentation/support links, live tool testing, and directory validation remain release gates.
+Version 0.1.0, prepared for the Claude Directory. Listing availability depends on Anthropic's review. The plugin uses Modern Mail's remote MCP connector, which is listed separately.
 
 ## Public links
 
