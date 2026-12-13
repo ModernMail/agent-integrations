@@ -6,9 +6,15 @@ Write thoughtful personal letters with Claude and save them as Modern Mail draft
 
 Install the plugin, connect Modern Mail from its Connectors tab, and sign in to your Modern Mail account through OAuth. No API key belongs in this package. Ask Claude to write a thank-you note, browse stationery, or revise an existing draft. Choose a card when prompted and review the saved result in Modern Mail.
 
-## Example
+## Examples
 
-“Help me write a thank-you note to our hosts. Show me suitable stationery, then save a draft after I choose.”
+- “Help me write a thank-you note to our hosts. Show me suitable stationery, then save a draft after I choose.”
+- “Find my draft to Rowan and make it warmer without making it longer. Show me the change before you save it.”
+- “Add a birthday letter for my sister to my Birthdays collection.”
+
+## Troubleshooting
+
+If the Modern Mail tools are unavailable or return an authorization error, reconnect Modern Mail from the Connectors tab and sign in again. If a save is uncertain, ask Claude to check the letter before retrying so a duplicate is not created. For anything else, contact [support](https://www.modernmailapp.com/pages/contact).
 
 ## Boundaries
 
