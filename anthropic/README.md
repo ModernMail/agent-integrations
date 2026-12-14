@@ -18,7 +18,7 @@ If the Modern Mail tools are unavailable or return an authorization error, recon
 
 ## Boundaries
 
-The plugin prepares drafts; it does not purchase postage, submit orders, print, or send mail. Collections containing Cart or Sent letters cannot accept new members. Handwriting composition is distinct from saving text and requires the available glyph workflow and human review.
+The plugin prepares drafts; it does not purchase postage, submit orders, print, or send mail. Collections containing Cart or Sent letters cannot accept new members. Handwriting composition is distinct from saving text and requires human review in Modern Mail.
 
 ## Data handling
 
@@ -33,3 +33,5 @@ Version 0.1.0, prepared for the Claude Directory. Listing availability depends o
 - [Privacy policy](https://www.modernmailapp.com/policies/privacy-policy)
 - [Support](https://www.modernmailapp.com/pages/contact)
 - [Terms of service](https://www.modernmailapp.com/policies/terms-of-service)
+
+For optional Claude handwriting previews, see the [write-letter skill](skills/write-letter/SKILL.md).
