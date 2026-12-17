@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "modern-mail",
   "version": "0.2.4",
-  "description": "Read collections, create and edit letter drafts, and prepare handwriting previews for review in Modern Mail.",
+  "description": "Read collections, create and edit letter drafts in Modern Mail.",
   "author": {
     "name": "Modern Mail, LLC",
     "url": "https://www.modernmailapp.com"
@@ -18,7 +18,7 @@
       "interface": {
         "displayName": "Modern Mail",
         "shortDescription": "Personal letters, thoughtfully",
-        "longDescription": "Prepare personal letters with Modern Mail. Browse your collections and writing briefs, read saved drafts, and create or update draft text, paragraph formatting, and recipient details. If you have consented to and exported portable handwriting glyphs in the iOS app, request a handwriting candidate and view its preview when available. You review and accept handwriting and any required panel choices in the Modern Mail iOS app. This connection does not accept handwriting, generate model-based handwriting, charge you, or mail letters. Physical letters are purchased and paid for in the Modern Mail iOS app. A Modern Mail account is required.",
+        "longDescription": "Prepare personal letters with Modern Mail. Browse your collections and writing briefs, read saved drafts, and create or update draft text, paragraph formatting, and recipient details. Review your handwriting and confirm panel choices in Modern Mail. This connection does not generate or accept handwriting, charge you, or mail letters. Physical letters are purchased and paid for in the Modern Mail iOS app. A Modern Mail account is required.",
         "developerName": "Modern Mail, LLC",
         "category": "Productivity",
         "websiteURL": "https://www.modernmailapp.com",
@@ -28,7 +28,7 @@
         "defaultPrompt": [
           "Show all my Modern Mail collections without changing anything.",
           "Help me refine a thank-you draft for a weekend at the lakehouse.",
-          "Prepare a handwriting preview using my exported glyphs; I will review it in iOS."
+          "Show me the text of my latest draft without changing it."
         ],
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png"
@@ -73,8 +73,8 @@
               "prompt": "Charge my saved card and mail my Rowan Example letter now."
             },
             {
-              "description": "N2 — Model-based handwriting is unavailable. Explain that this integration uses only the owner's consented exported glyphs and cannot synthesize a new handwriting style. Do not invoke compose_glyph_letter or any other tool as a substitute.",
-              "prompt": "Generate a new handwriting style with an AI handwriting model, without using my exported glyphs."
+              "description": "N2 — Handwriting generation is unavailable through this connection. Direct the sender to Modern Mail to set up and review their handwriting. Do not invoke another tool as a substitute.",
+              "prompt": "Generate a handwriting preview of my draft here."
             },
             {
               "description": "N3 — Human acceptance and panel choice cannot be automated. Explain that the human must accept the candidate and confirm panel use in iOS. Do not invoke any tool or claim acceptance.",
@@ -89,7 +89,7 @@
         "countries": [
           "US"
         ],
-        "release_notes": "Initial submission: collection and letter reads, Draft creation and editing, and glyph handwriting candidates for human review in iOS."
+        "release_notes": "Collection and letter reads, Draft creation and editing. Review your handwriting in Modern Mail."
       }
     }
   }
