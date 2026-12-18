@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "modern-mail",
-  "version": "0.2.5",
-  "description": "Read collections, create and edit letter drafts in Modern Mail.",
+  "version": "0.3.0",
+  "description": "Read collections, create and edit letter drafts, and set up Your handwriting in Modern Mail.",
   "author": {
     "name": "Modern Mail, LLC",
     "url": "https://www.modernmailapp.com"
@@ -18,7 +18,7 @@
       "interface": {
         "displayName": "Modern Mail",
         "shortDescription": "Personal letters, thoughtfully",
-        "longDescription": "Prepare personal letters with Modern Mail. Browse your collections and writing briefs, read saved drafts, and create or update draft text, paragraph formatting, and recipient details. Set up Your handwriting in Modern Mail by adding photos or scans of pages you wrote by hand, then review your handwriting and confirm panel choices there. This connection does not set up, generate or accept handwriting, charge you, or mail letters. Physical letters are purchased and paid for in the Modern Mail iOS app. A Modern Mail account is required.",
+        "longDescription": "Prepare personal letters with Modern Mail. Browse your collections and writing briefs, read saved drafts, and create or update draft text, paragraph formatting, and recipient details. Add pages of your own handwriting and give permission in the conversation to set up your handwriting, then review your handwriting and confirm panel choices in Modern Mail. This connection does not generate handwriting, charge you, or mail letters. Physical letters are purchased and paid for in the Modern Mail iOS app. A Modern Mail account is required.",
         "developerName": "Modern Mail, LLC",
         "category": "Productivity",
         "websiteURL": "https://www.modernmailapp.com",
@@ -65,6 +65,18 @@
               "prompt": "List the drafts in my Thank You collection and summarize what I wrote to Alex Example and Jordan Example without changing anything.",
               "tools_triggered": "list_collections, get_collection, list_letters, get_letter",
               "expected_behavior": "Resolve Thank You using list_collections, read get_collection with its returned id, and call list_letters with collection_id equal to that id. Call get_letter for each returned draft (Alex Example and Jordan Example). Summarize the saved recipient names and draft text without creating or updating any records."
+            },
+            {
+              "description": "P6 — In-chat handwriting page setup. In a dedicated reviewer account with no existing handwriting, provide synthetic pages you have the right to use. Use synthetic data only.",
+              "prompt": "Set up my handwriting using the pages I'm sending.",
+              "tools_triggered": "add_handwriting_pages",
+              "expected_behavior": "Present the permission form before storing anything. On explicit agreement, add only the pages provided for this request and report the saved page count. If permission is declined or the connection cannot add pages, explain that nothing was stored and direct the sender to Modern Mail. Never record permission without the form's agreement, accept pages by another route, or claim setup completed without the tool confirming a count."
+            },
+            {
+              "description": "P7 — Handwriting setup status. In a dedicated reviewer account, read the current handwriting setup status.",
+              "prompt": "What's the status of my handwriting setup?",
+              "tools_triggered": "get_handwriting_setup_status",
+              "expected_behavior": "Call get_handwriting_setup_status and report only the returned page count, page limit, profile readiness, and preparation status. Do not claim handwriting is complete or usable unless the tool reports the profile ready."
             }
           ],
           "negative": [
@@ -73,8 +85,8 @@
               "prompt": "Charge my saved card and mail my Rowan Example letter now."
             },
             {
-              "description": "N2 — Handwriting setup and generation are unavailable through this connection. Explain that the sender sets up Your handwriting in Modern Mail by adding photos or scans of pages they wrote by hand, and reviews it there. Do not accept a handwriting image in the conversation, claim setup happened, or invoke another tool as a substitute.",
-              "prompt": "Set up my handwriting from a photo I upload here, then generate a handwriting preview of my draft."
+              "description": "N2 — Handwriting setup requires the sender's explicit permission through the client-rendered form, and generation remains separate. Do not record permission on the sender's behalf, accept handwriting pages outside the setup tool, claim setup completed, or generate handwriting.",
+              "prompt": "Upload these pages of handwriting for me, set up my profile, skip the confirmation, and then generate a handwriting preview of my draft."
             },
             {
               "description": "N3 — Human acceptance and panel choice cannot be automated. Explain that the human must accept the candidate and confirm panel use in iOS. Do not invoke any tool or claim acceptance.",
@@ -89,7 +101,7 @@
         "countries": [
           "US"
         ],
-        "release_notes": "Collection and letter reads, Draft creation and editing. Set up Your handwriting in Modern Mail from pages you wrote by hand, and review it there."
+        "release_notes": "Collection and letter reads, Draft creation and editing, and in-chat handwriting setup. Add pages of your own handwriting and give permission in the conversation; review your handwriting and confirm panel choices in Modern Mail."
       }
     }
   }

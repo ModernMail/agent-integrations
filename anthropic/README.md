@@ -18,7 +18,7 @@ If the Modern Mail tools are unavailable or return an authorization error, recon
 
 ## Boundaries
 
-The plugin prepares drafts; it does not purchase postage, submit orders, print, or send mail. Collections containing Cart or Sent letters cannot accept new members. Handwriting composition is distinct from saving text and requires human review in Modern Mail. You set up Your handwriting in Modern Mail by adding photos or scans of pages you wrote by hand; the plugin does not collect handwriting images or permission.
+The plugin prepares drafts; it does not purchase postage, submit orders, print, or send mail. Collections containing Cart or Sent letters cannot accept new members. Handwriting composition is distinct from saving text and requires human review in Modern Mail. You set up Your handwriting in Modern Mail by adding photos or scans of pages you wrote by hand; this connection does not offer in-chat handwriting setup, so the plugin does not collect handwriting images or permission.
 
 ## Data handling
 
@@ -26,7 +26,7 @@ The plugin sends requested letter copy, recipient details, card choices, and rec
 
 ## Status
 
-Version 0.1.1, prepared for the Claude Directory. Listing availability depends on Anthropic's review. The plugin uses Modern Mail's remote MCP connector, which is listed separately.
+Version 0.1.2, prepared for the Claude Directory. Listing availability depends on Anthropic's review. The plugin uses Modern Mail's remote MCP connector, which is listed separately.
 
 ## Public links
 
