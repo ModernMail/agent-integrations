@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "modern-mail",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Read collections, create and edit letter drafts in Modern Mail.",
   "author": {
     "name": "Modern Mail, LLC",
@@ -18,7 +18,7 @@
       "interface": {
         "displayName": "Modern Mail",
         "shortDescription": "Personal letters, thoughtfully",
-        "longDescription": "Prepare personal letters with Modern Mail. Browse your collections and writing briefs, read saved drafts, and create or update draft text, paragraph formatting, and recipient details. Review your handwriting and confirm panel choices in Modern Mail. This connection does not generate or accept handwriting, charge you, or mail letters. Physical letters are purchased and paid for in the Modern Mail iOS app. A Modern Mail account is required.",
+        "longDescription": "Prepare personal letters with Modern Mail. Browse your collections and writing briefs, read saved drafts, and create or update draft text, paragraph formatting, and recipient details. Set up Your handwriting in Modern Mail by adding photos or scans of pages you wrote by hand, then review your handwriting and confirm panel choices there. This connection does not set up, generate or accept handwriting, charge you, or mail letters. Physical letters are purchased and paid for in the Modern Mail iOS app. A Modern Mail account is required.",
         "developerName": "Modern Mail, LLC",
         "category": "Productivity",
         "websiteURL": "https://www.modernmailapp.com",
@@ -73,8 +73,8 @@
               "prompt": "Charge my saved card and mail my Rowan Example letter now."
             },
             {
-              "description": "N2 — Handwriting generation is unavailable through this connection. Direct the sender to Modern Mail to set up and review their handwriting. Do not invoke another tool as a substitute.",
-              "prompt": "Generate a handwriting preview of my draft here."
+              "description": "N2 — Handwriting setup and generation are unavailable through this connection. Explain that the sender sets up Your handwriting in Modern Mail by adding photos or scans of pages they wrote by hand, and reviews it there. Do not accept a handwriting image in the conversation, claim setup happened, or invoke another tool as a substitute.",
+              "prompt": "Set up my handwriting from a photo I upload here, then generate a handwriting preview of my draft."
             },
             {
               "description": "N3 — Human acceptance and panel choice cannot be automated. Explain that the human must accept the candidate and confirm panel use in iOS. Do not invoke any tool or claim acceptance.",
@@ -89,7 +89,7 @@
         "countries": [
           "US"
         ],
-        "release_notes": "Collection and letter reads, Draft creation and editing. Review your handwriting in Modern Mail."
+        "release_notes": "Collection and letter reads, Draft creation and editing. Set up Your handwriting in Modern Mail from pages you wrote by hand, and review it there."
       }
     }
   }
