@@ -1,6 +1,6 @@
 {
   "repository": "ModernMail/modern-mail",
-  "commit": "0c64b8bd35553cbc8403752f570b5eefb2662436",
+  "commit": "02e87f18179decaa6efe25388d82832e4f209410",
   "files": {
     "LICENSE": "b493420382c3c492d414275f9a9a03aeb020959d64bc1bbf68dce9b6eec657fa",
     "README.md": "50095692f620ee47f1bc5e488292b87c5144a69baed3c01051a877f79e460a82",
@@ -9,7 +9,7 @@
     "anthropic/README.md": "d45fca479a153660b5e00896be1afee2eeea931496c5217578569f2af43260d1",
     "anthropic/commands/write-letter.md": "5fb5faf146fc3116bf9f7b3f49ddcadd1e50d6764f30367b98d6c5fed57f9ab9",
     "openai/assets/icon.png": "50c287b468239cce38852b98950430882bb6ebaf03e29529c0bc199b88a1f617",
-    "openai/mcp-auth.json": "ffa456c46000bd349b416865c33c0da33a0661900516e8d95d759700883b4499",
+    "openai/mcp-auth.json": "41ea7e5e628eebf9ff3158d598c0a5bfb4501a1f85b9a664bd63d5153b9af4c1",
     "openai/package.py": "0c5d370952f8746889f5e4314bc3a5895f5989d30eeecbf98bdb4ce48303e03a",
     "openai/plugin.json": "f5dd3010b5edab8953e8a08dce22501309cfd2fb066f0146a4b85aa98acfbc77",
     "shared/GUIDANCE.md": "1d9c0d3988fd152e2d460be4674b922ac1f09e7b78d1ac7324547f6fcd9e7b71",
