@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "modern-mail",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Read collections, create and edit letter drafts, and set up Your handwriting in Modern Mail.",
   "author": {
     "name": "Modern Mail, LLC",
@@ -18,7 +18,7 @@
       "interface": {
         "displayName": "Modern Mail",
         "shortDescription": "Personal letters, thoughtfully",
-        "longDescription": "Prepare personal letters with Modern Mail. Browse your collections and writing briefs, read saved drafts, and create or update draft text, paragraph formatting, and recipient details. Add pages of your own handwriting and give permission in the conversation to set up your handwriting, then review and accept your handwriting in Modern Mail. This connection does not generate handwriting, charge you, or mail letters. Physical letters are purchased and paid for in the Modern Mail iOS app. A Modern Mail account is required.",
+        "longDescription": "Prepare personal letters with Modern Mail. Browse your collections and writing briefs, read saved drafts, and create or update draft text, paragraph formatting, and recipient details. Add pages of your own handwriting and give permission in the conversation to set up your handwriting. Preview a saved draft in your handwriting in a private Modern Mail card, and choose to use both inside panels when a letter needs them. Preview images of your draft are shown in this conversation. Review and accept your handwriting in Modern Mail; this connection never accepts handwriting for you, charges you, or mails letters. Physical letters are purchased and paid for in the Modern Mail iOS app. A Modern Mail account is required.",
         "developerName": "Modern Mail, LLC",
         "category": "Productivity",
         "websiteURL": "https://www.modernmailapp.com",
