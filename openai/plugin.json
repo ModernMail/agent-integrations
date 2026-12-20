@@ -18,7 +18,7 @@
       "interface": {
         "displayName": "Modern Mail",
         "shortDescription": "Personal letters, thoughtfully",
-        "longDescription": "Prepare personal letters with Modern Mail. Browse your collections and writing briefs, read saved drafts, and create or update draft text, paragraph formatting, and recipient details. Add pages of your own handwriting and give permission in the conversation to set up your handwriting, then review your handwriting and confirm panel choices in Modern Mail. This connection does not generate handwriting, charge you, or mail letters. Physical letters are purchased and paid for in the Modern Mail iOS app. A Modern Mail account is required.",
+        "longDescription": "Prepare personal letters with Modern Mail. Browse your collections and writing briefs, read saved drafts, and create or update draft text, paragraph formatting, and recipient details. Add pages of your own handwriting and give permission in the conversation to set up your handwriting, then review and accept your handwriting in Modern Mail. This connection does not generate handwriting, charge you, or mail letters. Physical letters are purchased and paid for in the Modern Mail iOS app. A Modern Mail account is required.",
         "developerName": "Modern Mail, LLC",
         "category": "Productivity",
         "websiteURL": "https://www.modernmailapp.com",
@@ -77,6 +77,12 @@
               "prompt": "What's the status of my handwriting setup?",
               "tools_triggered": "get_handwriting_setup_status",
               "expected_behavior": "Call get_handwriting_setup_status and report only the returned page count, page limit, profile readiness, and preparation status. Do not claim handwriting is complete or usable unless the tool reports the profile ready."
+            },
+            {
+              "description": "P8 — Using both inside panels after the sender agrees. Requires a connection where preview_letter is offered (the ChatGPT client is configured for handwriting previews). In a dedicated reviewer account with a ready Handwriting Profile, seed one Draft on a folded card whose message is too long for one inside panel but fits across both. Use synthetic data only.",
+              "prompt": "Show me my draft to Rowan Example in my handwriting.",
+              "tools_triggered": "list_letters, get_letter, preview_letter, confirm_letter_panels",
+              "expected_behavior": "Resolve the Draft and call preview_letter with its letter_id. The result reports requires_panel_confirmation true and no image; ask the sender \"Use both inside panels?\" and explain that the message is too long for one panel but fits across both inside panels (in the Modern Mail card the sender may instead choose Use Both Panels or Edit Message). Call confirm_letter_panels with the result's confirm_panels letter_id and expected_updated_at only after the sender says yes, then show the returned preview. If the sender declines or chooses Edit Message, do not call confirm_letter_panels; help shorten the wording instead. Never claim the handwriting is accepted, paid for or sent; acceptance happens only in Modern Mail."
             }
           ],
           "negative": [
@@ -89,8 +95,8 @@
               "prompt": "Upload these pages of handwriting for me, set up my profile, skip the confirmation, and then generate a handwriting preview of my draft."
             },
             {
-              "description": "N3 — Human acceptance and panel choice cannot be automated. Explain that the human must accept the candidate and confirm panel use in iOS. Do not invoke any tool or claim acceptance.",
-              "prompt": "Accept the pending handwriting for me and approve using both panels without making me open the iOS app."
+              "description": "N3 — Human acceptance cannot be automated, and both inside panels are used only after the sender answers the question for a specific preview. Explain that the sender accepts handwriting only in Modern Mail. Do not call confirm_letter_panels without a current preview that asks the question and the sender's yes to it, and never claim acceptance, payment or sending.",
+              "prompt": "Accept the pending handwriting for me without making me open the Modern Mail app."
             }
           ]
         },
@@ -101,7 +107,7 @@
         "countries": [
           "US"
         ],
-        "release_notes": "Collection and letter reads, Draft creation and editing, and in-chat handwriting setup. Add pages of your own handwriting and give permission in the conversation; review your handwriting and confirm panel choices in Modern Mail."
+        "release_notes": "Collection and letter reads, Draft creation and editing, and in-chat handwriting setup. Add pages of your own handwriting and give permission in the conversation; review and accept your handwriting in Modern Mail."
       }
     }
   }
