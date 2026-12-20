@@ -2,7 +2,11 @@
   "mcpServers": {
     "modern-mail": {
       "type": "http",
-      "url": "https://mcp.modernmailapp.com"
+      "url": "https://mcp.modernmailapp.com",
+      "oauth": {
+        "clientId": "ea538e59-d2e4-49af-9eb7-399d3e422199",
+        "callbackPort": 47823
+      }
     }
   }
 }

@@ -1,13 +1,13 @@
 {
   "repository": "ModernMail/modern-mail",
-  "commit": "44bedf940af5fd2134d5e8ac71871327efea4f65",
+  "commit": "f9755d4a4daf3fa3d7e22b740c22d8d02fbb5e4b",
   "files": {
     "LICENSE": "b493420382c3c492d414275f9a9a03aeb020959d64bc1bbf68dce9b6eec657fa",
-    "README.md": "50095692f620ee47f1bc5e488292b87c5144a69baed3c01051a877f79e460a82",
-    "anthropic/.claude-plugin/plugin.json": "38c688183192989f7446d55b1601724ea0af812fb18a5be1e6b92a6879776ddb",
-    "anthropic/.mcp.json": "3b7f299a4d93f3e26b25b393d7c363fb106138fce99d98df91bbfea6aa15863e",
-    "anthropic/README.md": "d45fca479a153660b5e00896be1afee2eeea931496c5217578569f2af43260d1",
-    "anthropic/commands/write-letter.md": "5fb5faf146fc3116bf9f7b3f49ddcadd1e50d6764f30367b98d6c5fed57f9ab9",
+    "README.md": "1aa2a0783cabd4c13d3102f593410be48c9b6c6ab40d5e0c40c030c2eac45904",
+    "anthropic/.claude-plugin/plugin.json": "234e7fefc94bf137afc7ab3a3755c4e75c17e6ab93746a8c460dd9c58fdc5d53",
+    "anthropic/.mcp.json": "8d6a86111f8f25895af445f32d6d8a2f03a26fe5bdb2af8edb7b8d7a195b45a4",
+    "anthropic/README.md": "414fabee61e9249c61b8889a32547beaca17cc0c3d82f6865fc9fdc326de8a56",
+    "anthropic/commands/write-letter.md": "8df1db438701b88aed941930577e92b9b214807d9e655121a007ed4c79ae53ae",
     "openai/assets/icon.png": "50c287b468239cce38852b98950430882bb6ebaf03e29529c0bc199b88a1f617",
     "openai/mcp-auth.json": "41ea7e5e628eebf9ff3158d598c0a5bfb4501a1f85b9a664bd63d5153b9af4c1",
     "openai/package.py": "0c5d370952f8746889f5e4314bc3a5895f5989d30eeecbf98bdb4ce48303e03a",
@@ -15,6 +15,7 @@
     "shared/GUIDANCE.md": "d08afe451c183d65f8f16e9f40403ce081bda87fc35f9bff88179bce46e49c5d",
     "shared/production-mcp.json": "522a3cce2ea2cb17aa639770cd29ce5e245934fa7f7fc0660f37a5a64868beab",
     "anthropic/.claude-plugin/icon.png": "50c287b468239cce38852b98950430882bb6ebaf03e29529c0bc199b88a1f617",
-    "anthropic/skills/write-letter/SKILL.md": "cf372dce1834c358d7bf5032eefb98eb329f4147d6059892f8604bb0133976ea"
+    "anthropic/skills/write-letter/SKILL.md": "1642679eb8786fa2400a11328411a8bee6a85ecbcc442e4b7a28a867317d1b81",
+    ".claude-plugin/marketplace.json": "ec97138dfa8a299c96617c1d8de4750e0c6774223acab0e4777ff657bfc434ff"
   }
 }

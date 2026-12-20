@@ -2,7 +2,8 @@
 
 Canonical source: the private ModernMail/modern-mail repository, integrations/agents/. This public distribution is a one-way snapshot only; changes must originate in the private source. No application code or private Git history is distributed.
 
-- anthropic/: Claude plugin bundle and remote MCP configuration.
+- anthropic/: Claude plugin bundle and remote MCP configuration. Install in Claude Code with `/plugin marketplace add ModernMail/agent-integrations`, then `/plugin install modern-mail@modern-mail`.
+- .claude-plugin/marketplace.json: the `modern-mail` Claude Code marketplace, which lists the plugin in anthropic/.
 - openai/: OpenAI package source; package.py builds the archive.
 - shared/: common guidance and connection metadata.
 
