@@ -8,7 +8,27 @@
         "tokenEndpointAuthMethod": "client_secret_post"
       },
       "authorizationUrl": "https://pzjbhwaebhmvtdqbqhbw.supabase.co/auth/v1/oauth/authorize",
-      "tokenUrl": "https://pzjbhwaebhmvtdqbqhbw.supabase.co/auth/v1/oauth/token"
+      "tokenUrl": "https://pzjbhwaebhmvtdqbqhbw.supabase.co/auth/v1/oauth/token",
+      "authorizationServerBase": "https://pzjbhwaebhmvtdqbqhbw.supabase.co/auth/v1",
+      "oidcEnabled": true,
+      "oidcConfigurationUrl": "https://pzjbhwaebhmvtdqbqhbw.supabase.co/auth/v1/.well-known/openid-configuration",
+      "oidcUserinfoEndpoint": "https://pzjbhwaebhmvtdqbqhbw.supabase.co/auth/v1/oauth/userinfo",
+      "oidcScopesSupported": [
+        "openid",
+        "profile",
+        "email",
+        "phone",
+        "offline_access"
+      ],
+      "resource": "https://mcp.modernmailapp.com",
+      "defaultScopes": [
+        "email",
+        "offline_access",
+        "openid",
+        "phone",
+        "profile"
+      ],
+      "baseScopes": []
     }
   }
 }
