@@ -2,18 +2,11 @@
 
 Write thoughtful personal letters with Claude and save them as Modern Mail drafts. The plugin combines a letter-writing workflow with Modern Mail's authenticated remote MCP connector.
 
-## Install in Claude Code
+## Setup
 
-```
-/plugin marketplace add ModernMail/agent-integrations
-/plugin install modern-mail@modern-mail
-```
+Add Modern Mail from [Claude's directory](https://claude.ai/directory): connect the Modern Mail connector and sign in to your Modern Mail account through OAuth. No API key belongs in this package. The plugin then works in chat, Cowork and Claude Code. In Claude Code, run `/mcp`, choose **modern-mail** and sign in to your Modern Mail account in the browser window that opens. Claude Code registers itself with Modern Mail's sign-in service automatically; there is nothing else to configure.
 
-Then run `/mcp`, choose **modern-mail** and sign in to your Modern Mail account in the browser. Sign-in uses Modern Mail's public Claude Code OAuth client over a local callback on port 47823; no API key or secret belongs in this package. To update later, run `/plugin update modern-mail@modern-mail`.
-
-## Setup on claude.ai
-
-Connect Modern Mail from its Connectors tab and sign in to your Modern Mail account through OAuth. Ask Claude to write a thank-you note, browse stationery, or revise an existing draft. Choose a card when prompted and review the saved result in Modern Mail.
+Ask Claude to write a thank-you note, browse stationery, or revise an existing draft. Choose a card when prompted and review the saved result in Modern Mail.
 
 ## Examples
 
@@ -23,7 +16,7 @@ Connect Modern Mail from its Connectors tab and sign in to your Modern Mail acco
 
 ## Troubleshooting
 
-If the Modern Mail tools are unavailable or return an authorization error, sign in again: run `/mcp` in Claude Code, or reconnect Modern Mail from the Connectors tab on claude.ai. If sign-in cannot start in Claude Code, make sure nothing else is using local port 47823. If a save is uncertain, ask Claude to check the letter before retrying so a duplicate is not created. For anything else, contact [support](https://www.modernmailapp.com/pages/contact).
+If the Modern Mail tools are unavailable or return an authorization error, sign in again: run `/mcp` in Claude Code, or reconnect Modern Mail from the Connectors tab on claude.ai. If a save is uncertain, ask Claude to check the letter before retrying so a duplicate is not created. For anything else, contact [support](https://www.modernmailapp.com/pages/contact).
 
 ## Boundaries
 
@@ -35,7 +28,7 @@ The plugin sends requested letter copy, recipient details, card choices, and rec
 
 ## Status
 
-Version 0.2.0. Available from the `modern-mail` Claude Code marketplace in this repository. Listing in Anthropic's directory depends on Anthropic's review.
+Version 0.2.2. Distributed through Claude's directory; each version is checked by Anthropic before it goes live.
 
 ## Public links
 

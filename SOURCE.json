@@ -1,12 +1,12 @@
 {
   "repository": "ModernMail/modern-mail",
-  "commit": "f9755d4a4daf3fa3d7e22b740c22d8d02fbb5e4b",
+  "commit": "b48a2f35e2fba2fa7088d0b431a2a36563f84c33",
   "files": {
     "LICENSE": "b493420382c3c492d414275f9a9a03aeb020959d64bc1bbf68dce9b6eec657fa",
-    "README.md": "1aa2a0783cabd4c13d3102f593410be48c9b6c6ab40d5e0c40c030c2eac45904",
-    "anthropic/.claude-plugin/plugin.json": "234e7fefc94bf137afc7ab3a3755c4e75c17e6ab93746a8c460dd9c58fdc5d53",
-    "anthropic/.mcp.json": "8d6a86111f8f25895af445f32d6d8a2f03a26fe5bdb2af8edb7b8d7a195b45a4",
-    "anthropic/README.md": "414fabee61e9249c61b8889a32547beaca17cc0c3d82f6865fc9fdc326de8a56",
+    "README.md": "e9b20f45e2734543ae2206facdc3894d280f3923003a54bc11dead6428149d0f",
+    "anthropic/.claude-plugin/plugin.json": "5b3466654127ad02a7e63a060210ebbd539e3aaeb2e75b4cc4a4f4a60b679bcb",
+    "anthropic/.mcp.json": "3b7f299a4d93f3e26b25b393d7c363fb106138fce99d98df91bbfea6aa15863e",
+    "anthropic/README.md": "946b81b1c20e198f9e06432780b3ad1a449b4e0e1ad47117cb1c65d7b43f884f",
     "anthropic/commands/write-letter.md": "8df1db438701b88aed941930577e92b9b214807d9e655121a007ed4c79ae53ae",
     "openai/assets/icon.png": "50c287b468239cce38852b98950430882bb6ebaf03e29529c0bc199b88a1f617",
     "openai/mcp-auth.json": "41ea7e5e628eebf9ff3158d598c0a5bfb4501a1f85b9a664bd63d5153b9af4c1",
@@ -15,7 +15,6 @@
     "shared/GUIDANCE.md": "d08afe451c183d65f8f16e9f40403ce081bda87fc35f9bff88179bce46e49c5d",
     "shared/production-mcp.json": "522a3cce2ea2cb17aa639770cd29ce5e245934fa7f7fc0660f37a5a64868beab",
     "anthropic/.claude-plugin/icon.png": "50c287b468239cce38852b98950430882bb6ebaf03e29529c0bc199b88a1f617",
-    "anthropic/skills/write-letter/SKILL.md": "1642679eb8786fa2400a11328411a8bee6a85ecbcc442e4b7a28a867317d1b81",
-    ".claude-plugin/marketplace.json": "ec97138dfa8a299c96617c1d8de4750e0c6774223acab0e4777ff657bfc434ff"
+    "anthropic/skills/write-letter/SKILL.md": "1642679eb8786fa2400a11328411a8bee6a85ecbcc442e4b7a28a867317d1b81"
   }
 }
