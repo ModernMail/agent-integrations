@@ -4,7 +4,7 @@ Write thoughtful personal letters with Claude and save them as Modern Mail draft
 
 ## Setup
 
-Add Modern Mail from [Claude's directory](https://claude.ai/directory): connect the Modern Mail connector and sign in to your Modern Mail account through OAuth. No API key belongs in this package. The plugin then works in chat, Cowork and Claude Code. In Claude Code, run `/mcp`, choose **modern-mail** and sign in to your Modern Mail account in the browser window that opens. Claude Code registers itself with Modern Mail's sign-in service automatically; there is nothing else to configure.
+Add Modern Mail from Claude's directory: connect the Modern Mail connector and sign in to your Modern Mail account through OAuth. No API key belongs in this package. The plugin then works in chat, Cowork and Claude Code. In Claude Code, run `/mcp`, choose **modern-mail** and sign in to your Modern Mail account in the browser window that opens. Claude Code registers itself with Modern Mail's sign-in service automatically; there is nothing else to configure.
 
 Ask Claude to write a thank-you note, browse stationery, or revise an existing draft. Choose a card when prompted and review the saved result in Modern Mail.
 
@@ -16,7 +16,7 @@ Ask Claude to write a thank-you note, browse stationery, or revise an existing d
 
 ## Troubleshooting
 
-If the Modern Mail tools are unavailable or return an authorization error, sign in again: run `/mcp` in Claude Code, or reconnect Modern Mail from the Connectors tab on claude.ai. If a save is uncertain, ask Claude to check the letter before retrying so a duplicate is not created. For anything else, contact [support](https://www.modernmailapp.com/pages/contact).
+If the Modern Mail tools are unavailable or return an authorization error, sign in again: run `/mcp` in Claude Code, or reconnect Modern Mail from Claude's Connectors settings. If a save is uncertain, ask Claude to check the letter before retrying so a duplicate is not created. For anything else, contact [support](https://www.modernmailapp.com/pages/contact).
 
 ## Boundaries
 
@@ -28,7 +28,7 @@ The plugin sends requested letter copy, recipient details, card choices, and rec
 
 ## Status
 
-Version 0.2.3. Available in Claude's directory.
+Version 0.2.4. Available in Claude's directory.
 
 ## Public links
 

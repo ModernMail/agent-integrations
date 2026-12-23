@@ -1,12 +1,12 @@
 {
   "repository": "ModernMail/modern-mail",
-  "commit": "54fd8572f4be1418f7cf0b1ee4e22941c03a761a",
+  "commit": "b6bb65ecb187d907af3f944fc816fc58e2c7f199",
   "files": {
     "LICENSE": "b493420382c3c492d414275f9a9a03aeb020959d64bc1bbf68dce9b6eec657fa",
     "README.md": "b2eb566f3c79ee892a9cdd0fa22b8dce2df0e02d0460348f6c1d264fea38c16f",
-    "anthropic/.claude-plugin/plugin.json": "52ba9ee7d1c7c292f6d44ac6454a108b6558cb37db0aea48c810be38e90c6bf3",
+    "anthropic/.claude-plugin/plugin.json": "ad5903e241874f6b755e8febf1aea576c9b893a6a0c544651f03e8d765861f1b",
     "anthropic/.mcp.json": "3b7f299a4d93f3e26b25b393d7c363fb106138fce99d98df91bbfea6aa15863e",
-    "anthropic/README.md": "fd3e87bebbb8a05960d3c7eeb750ff71b948aface82b5532402aa4ed6c3f683b",
+    "anthropic/README.md": "941a20915d44f6522db5e2f51338c521630f77a8b19a4a111a86a53879473a0b",
     "anthropic/commands/write-letter.md": "8df1db438701b88aed941930577e92b9b214807d9e655121a007ed4c79ae53ae",
     "openai/assets/icon.png": "50c287b468239cce38852b98950430882bb6ebaf03e29529c0bc199b88a1f617",
     "openai/mcp-auth.json": "651902684cb4a178d53bbc39cf1f334f129ae697201ce84673b3e6774b1ac0f1",
