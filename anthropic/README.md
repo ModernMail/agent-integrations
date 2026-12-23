@@ -28,7 +28,7 @@ The plugin sends requested letter copy, recipient details, card choices, and rec
 
 ## Status
 
-Version 0.2.2. Distributed through Claude's directory; each version is checked by Anthropic before it goes live.
+Version 0.2.3. Available in Claude's directory.
 
 ## Public links
 
