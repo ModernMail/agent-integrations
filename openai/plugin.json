@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "modern-mail",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Choose stationery, draft letters and review handwriting. You decide whether to start Shopify checkout.",
   "author": {
     "name": "Modern Mail, LLC",
@@ -18,7 +18,7 @@
       "interface": {
         "displayName": "Modern Mail",
         "shortDescription": "Personal letters, thoughtfully",
-        "longDescription": "During Connect, sign in on the web or choose Create Account where offered. Then decide whether to grant access. Browse stationery, create collections and edit draft text, formatting and envelope details. Where supported, add pages of your own handwriting with permission and see private previews in this conversation. On interactive Modern Mail cards, you choose Approve Handwriting, then review the finished letters and price before choosing Proceed to Checkout. Without interactive cards, follow the links to review and continue in Modern Mail. You pay on Shopify, never in chat. The assistant cannot approve handwriting, start checkout, pay or mail letters for you.",
+        "longDescription": "During Connect, sign in on the web or choose Create Account where offered. Then decide whether to grant access. Browse stationery, create collections and edit draft text, formatting and envelope details. Where supported, add pages of your own handwriting with permission and see private previews in this conversation. On interactive Modern Mail cards, you choose Approve Handwriting, then review the finished letters and price before choosing Proceed to Checkout. Without interactive cards, follow the links to review and continue in Modern Mail, where checkout includes everything in your Cart. You pay on Shopify, never in chat. The assistant cannot approve handwriting, start checkout, pay or mail letters for you.",
         "developerName": "Modern Mail, LLC",
         "category": "Productivity",
         "websiteURL": "https://www.modernmailapp.com",
@@ -125,7 +125,7 @@
           ]
         },
         "commerce": true,
-        "commerce_description": "Physical letters for US delivery. Only the sender can choose Approve Handwriting and, separately, Proceed to Checkout on supported Modern Mail cards. Final Product review covers the stationery, handwriting, envelope and price for the selected letters or whole collection, excluding unrelated Cart items. Without cards, the sender continues via Modern Mail links. Shopify hosts checkout and takes payment outside chat. The assistant cannot authorize a purchase, access payment details or send mail."
+        "commerce_description": "Physical letters for US delivery. Only the sender can choose Approve Handwriting and, separately, Proceed to Checkout on supported Modern Mail cards. Final Product review covers the stationery, handwriting, envelope and price for the selected letters or whole collection, excluding unrelated Cart items. Without cards, the sender continues via Modern Mail links, where checkout includes everything in Cart. Shopify hosts checkout and takes payment outside chat. The assistant cannot authorize a purchase, access payment details or send mail."
       },
       "publication": {
         "countries": [

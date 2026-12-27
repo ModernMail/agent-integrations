@@ -1,6 +1,6 @@
 {
   "repository": "ModernMail/modern-mail",
-  "commit": "2d267b359ae768f4676b439fc0c384155b6fc3cf",
+  "commit": "1b6ecc937a857b9959e27cff6a237fe957e676a6",
   "files": {
     "LICENSE": "b493420382c3c492d414275f9a9a03aeb020959d64bc1bbf68dce9b6eec657fa",
     "README.md": "43272a078d54d1fbdc915ae2175c6a33d6c2c3369f8350d6e9d0c0a1f4330af8",
@@ -11,7 +11,7 @@
     "openai/assets/icon.png": "50c287b468239cce38852b98950430882bb6ebaf03e29529c0bc199b88a1f617",
     "openai/mcp-auth.json": "651902684cb4a178d53bbc39cf1f334f129ae697201ce84673b3e6774b1ac0f1",
     "openai/package.py": "0c5d370952f8746889f5e4314bc3a5895f5989d30eeecbf98bdb4ce48303e03a",
-    "openai/plugin.json": "4c1a551b348868184dafd51850f95f1332d9bfcb224d21e23499fa8e6e9f5038",
+    "openai/plugin.json": "2ad848ff6a8731fb145c49913cd29168d0e6c67f0a0ee56215028f857cc604fc",
     "shared/GUIDANCE.md": "e4de42adfbbd72f47862a69c219bd70861da810137ae9dcd05e51cd0785d7f80",
     "shared/production-mcp.json": "522a3cce2ea2cb17aa639770cd29ce5e245934fa7f7fc0660f37a5a64868beab",
     "anthropic/.claude-plugin/icon.png": "50c287b468239cce38852b98950430882bb6ebaf03e29529c0bc199b88a1f617",
