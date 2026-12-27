@@ -1,7 +1,7 @@
 {
   "name": "modern-mail",
   "version": "0.2.4",
-  "description": "Write personal letters, choose stationery, save drafts, and set up and preview Your handwriting in Modern Mail.",
+  "description": "Sign in or create an account during Connect where available. Draft letters, approve handwriting yourself and choose whether to open Shopify checkout. Pay on Shopify, not in Claude.",
   "author": {
     "name": "Modern Mail",
     "url": "https://modernmailapp.com"

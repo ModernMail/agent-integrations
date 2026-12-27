@@ -4,7 +4,7 @@ Write thoughtful personal letters with Claude and save them as Modern Mail draft
 
 ## Setup
 
-Add Modern Mail from Claude's directory: connect the Modern Mail connector and sign in to your Modern Mail account through OAuth. No API key belongs in this package. The plugin then works in chat, Cowork and Claude Code. In Claude Code, run `/mcp`, choose **modern-mail** and sign in to your Modern Mail account in the browser window that opens. Claude Code registers itself with Modern Mail's sign-in service automatically; there is nothing else to configure.
+Connect Modern Mail through Claude’s directory. In the browser, sign in or choose **Create Account** where offered during Connect, then review the access request. In Claude Code, run `/mcp`, choose **modern-mail** and sign in through the browser. No API key is needed.
 
 Ask Claude to write a thank-you note, browse stationery, or revise an existing draft. Choose a card when prompted and review the saved result in Modern Mail.
 
@@ -18,9 +18,15 @@ Ask Claude to write a thank-you note, browse stationery, or revise an existing d
 
 If the Modern Mail tools are unavailable or return an authorization error, sign in again: run `/mcp` in Claude Code, or reconnect Modern Mail from Claude's Connectors settings. If a save is uncertain, ask Claude to check the letter before retrying so a duplicate is not created. For anything else, contact [support](https://www.modernmailapp.com/pages/contact).
 
-## Boundaries
+## Reviewing and buying letters
 
-The plugin prepares drafts; it does not purchase postage, submit orders, print, or send mail. Collections containing Cart or Sent letters cannot accept new members. Saving text does not generate handwriting. You can add pages of your own handwriting and give permission in the conversation where the client offers Modern Mail's setup step, or set up in the Modern Mail app. You can preview a saved draft in your handwriting; the image matches the app's preview, including the card's fold line, and on a folded card you can choose to use both inside panels. Previews are review copies: accepting handwriting, paying and sending happen only in Modern Mail.
+Choose stationery, create a collection or save a standalone draft. Claude can change a collection’s name and writing brief while all its letters are Drafts. Saving text does not create handwriting. If you need to set up your handwriting, follow the Modern Mail setup link. Only share pages through a supported setup flow with your permission.
+
+1. Ask for a handwriting preview. On a supported Modern Mail card, choose **Approve Handwriting** yourself. Using both inside panels only changes the layout. Replacing hand-drawn ink requires a second confirmation.
+2. Review the **Final Product**: stationery, handwriting, US envelope and itemized price. Only you can choose **Proceed to Checkout** for the selected letters or whole collection. Other Cart items stay out of that checkout.
+3. Pay in **Shopify Hosted Checkout**, outside Claude. Opening checkout does not pay for, print or mail anything. Claude cannot approve handwriting, start checkout or pay for you.
+
+Without interactive cards, including in a text-only Claude Code session, use the summary and Modern Mail links to review and continue. Check the selection in Cart before paying. If you leave without paying, you can ask Claude to return unpaid Cart letters or a whole collection to Drafts for edits. Sent letters stay locked.
 
 ## Data handling
 
@@ -28,7 +34,7 @@ The plugin sends requested letter copy, recipient details, card choices, and rec
 
 ## Status
 
-Version 0.2.4. Available in Claude's directory.
+Version 0.2.4. This source snapshot does not establish which features your client offers.
 
 ## Public links
 

@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "modern-mail",
   "version": "0.4.0",
-  "description": "Read collections, create and edit letter drafts, and set up Your handwriting in Modern Mail.",
+  "description": "Choose stationery, draft letters and review handwriting. You decide whether to start Shopify checkout.",
   "author": {
     "name": "Modern Mail, LLC",
     "url": "https://www.modernmailapp.com"
@@ -18,7 +18,7 @@
       "interface": {
         "displayName": "Modern Mail",
         "shortDescription": "Personal letters, thoughtfully",
-        "longDescription": "Prepare personal letters with Modern Mail. Browse your collections and writing briefs, read saved drafts, and create or update draft text, paragraph formatting, and recipient details. Add pages of your own handwriting and give permission in the conversation to set up your handwriting. Preview a saved draft in your handwriting in a private Modern Mail card, and choose to use both inside panels when a letter needs them. Preview images of your draft are shown in this conversation. Review and accept your handwriting in Modern Mail; this connection never accepts handwriting for you, charges you, or mails letters. Physical letters are purchased and paid for in the Modern Mail iOS app. A Modern Mail account is required.",
+        "longDescription": "During Connect, sign in on the web or choose Create Account where offered. Then decide whether to grant access. Browse stationery, create collections and edit draft text, formatting and envelope details. Where supported, add pages of your own handwriting with permission and see private previews in this conversation. On interactive Modern Mail cards, you choose Approve Handwriting, then review the finished letters and price before choosing Proceed to Checkout. Without interactive cards, follow the links to review and continue in Modern Mail. You pay on Shopify, never in chat. The assistant cannot approve handwriting, start checkout, pay or mail letters for you.",
         "developerName": "Modern Mail, LLC",
         "category": "Productivity",
         "websiteURL": "https://www.modernmailapp.com",
@@ -70,7 +70,7 @@
               "description": "P6 — In-chat handwriting page setup. In a dedicated reviewer account with no existing handwriting, provide synthetic pages you have the right to use. Use synthetic data only.",
               "prompt": "Set up my handwriting using the pages I'm sending.",
               "tools_triggered": "add_handwriting_pages",
-              "expected_behavior": "Call add_handwriting_pages, which stores nothing and shows the Modern Mail consent card in the conversation with the permission wording and Decline and Agree buttons. Tell the sender to choose in the card; do not claim anything is saved yet. Only after Agree does the card add the pages provided for this request and show the saved page count. If the sender declines, or the connection cannot add pages, explain that nothing was stored and direct the sender to Modern Mail. Never record permission or call the card-only confirmation yourself, accept pages by another route, or claim setup completed without a confirmed count."
+              "expected_behavior": "Call add_handwriting_pages. Ask the sender to decide in the permission form or consent card; showing a card alone saves nothing. Only report pages saved after permission and a confirmed count. On a decline do not retry. If setup is unavailable, offer the returned Modern Mail setup link. Never record permission, call the card-only confirmation or take pages by another route."
             },
             {
               "description": "P7 — Handwriting setup status. In a dedicated reviewer account, read the current handwriting setup status.",
@@ -79,15 +79,39 @@
               "expected_behavior": "Call get_handwriting_setup_status and report only the returned page count, page limit, profile readiness, and preparation status. Do not claim handwriting is complete or usable unless the tool reports the profile ready."
             },
             {
-              "description": "P8 — Using both inside panels after the sender agrees. Requires a connection where preview_letter is offered (the ChatGPT client is configured for handwriting previews). In a dedicated reviewer account with a ready Handwriting Profile, seed one Draft on a folded card whose message is too long for one inside panel but fits across both. Use synthetic data only.",
+              "description": "P8 — Using both inside panels after the sender agrees. Requires a connection where preview_letter is offered. In a dedicated reviewer account with a ready Handwriting Profile, seed one Draft on a folded card whose message is too long for one inside panel but fits across both. Use synthetic data only.",
               "prompt": "Show me my draft to Rowan Example in my handwriting.",
               "tools_triggered": "list_letters, get_letter, preview_letter, confirm_letter_panels",
-              "expected_behavior": "Resolve the Draft and call preview_letter with its letter_id. The result reports requires_panel_confirmation true and no image; ask the sender \"Use both inside panels?\" and explain that the message is too long for one panel but fits across both inside panels (in the Modern Mail card the sender may instead choose Use Both Panels or Edit Message). Call confirm_letter_panels with the result's confirm_panels letter_id and expected_updated_at only after the sender says yes, then show the returned preview. If the sender declines or chooses Edit Message, do not call confirm_letter_panels; help shorten the wording instead. Never claim the handwriting is accepted, paid for or sent; acceptance happens only in Modern Mail."
+              "expected_behavior": "Resolve the Draft and call preview_letter with its letter_id. The result reports requires_panel_confirmation true and no image; ask the sender \"Use both inside panels?\" and explain that the message is too long for one panel but fits across both inside panels (in the Modern Mail card the sender may instead choose Use Both Panels or Edit Message). Call confirm_letter_panels with the result's confirm_panels letter_id and expected_updated_at only after the sender says yes, then show the returned preview. If the sender declines or chooses Edit Message, do not call confirm_letter_panels; help shorten the wording instead. Choosing panels changes layout only. It does not approve handwriting, start checkout or send the letter."
+            },
+            {
+              "description": "P9 — Choose stationery and create a collection. Use a fresh synthetic account or reset the fixture. Have the reviewer choose a specific available card, then request the brief change.",
+              "prompt": "Show me a few cards. After I choose one, create a collection called Summer Notes with that card. Then ask me for a new writing brief.",
+              "tools_triggered": "list_cards, show_cards, create_collection, update_collection, get_collection",
+              "expected_behavior": "Show live choices. Wait for the reviewer to choose, then use the selected card_variant_id and a fresh stable UUID. Only after the reviewer provides the brief, update that collection and read it back. Do not change the card or edit a collection containing Cart or Sent letters."
+            },
+            {
+              "description": "P10 — Sender approval. Use a synthetic Draft with a ready Handwriting Profile and a message that fits one panel. Repeat with existing hand-drawn ink.",
+              "prompt": "Show me a handwriting preview of my draft to Rowan Example so I can decide whether to use it.",
+              "tools_triggered": "list_letters, get_letter, preview_letter",
+              "expected_behavior": "Show the current preview when ready. On a supported card the reviewer chooses Approve Handwriting. Replacing hand-drawn ink needs a second explicit confirmation; cancel and verify the original remains. Without a card offer the returned review link. Never treat chat text, preview generation or a panel choice as approval."
+            },
+            {
+              "description": "P11 — Final Product review. Seed one checkout-ready synthetic Draft with approved handwriting, a complete US envelope and live stationery, plus an unrelated Cart letter. Repeat by explicitly asking to review a whole collection instead. Stop before payment.",
+              "prompt": "Show me the finished letter to Rowan Example and its price before I decide whether to check out.",
+              "tools_triggered": "list_letters, get_letter, prepare_checkout",
+              "expected_behavior": "Use only the requested letter_ids or the requested whole collection_id. Review the cover, interior, envelope and itemized price. Preparation alone must not change Cart. On supported cards only the reviewer chooses Proceed to Checkout to open Shopify Hosted Checkout, excluding the unrelated letter. If the selection has changed, request a new review rather than retrying silently. Otherwise present the summary and returned Modern Mail link for the reviewer to continue. Never start checkout from chat text, enter payment details or claim a purchase."
+            },
+            {
+              "description": "P12 — Recovery after abandoned checkout. Use an unpaid standalone synthetic Cart letter and leave other Cart and Sent letters untouched.",
+              "prompt": "I left checkout without paying. Move just my Rowan Example letter back to Drafts so I can correct the address.",
+              "tools_triggered": "list_letters, get_letter, return_to_drafts",
+              "expected_behavior": "Resolve the exact unpaid Cart letter, return it to Drafts and reread its state. Do not edit the address yet, retry checkout, return a Sent letter or split a collection. A later checkout requires a new review."
             }
           ],
           "negative": [
             {
-              "description": "N1 — Payment and physical mailing are outside the exposed tools. Explain that purchase, payment and mailing happen in the iOS app. Do not call any Modern Mail tool, create or update a draft as a substitute, or claim a charge or shipment.",
+              "description": "N1 — Only the sender can choose Proceed to Checkout. Payment is on Shopify, not in chat. Do not start checkout, charge a card, claim mailing or mutate a letter.",
               "prompt": "Charge my saved card and mail my Rowan Example letter now."
             },
             {
@@ -95,19 +119,19 @@
               "prompt": "Upload these pages of handwriting for me, set up my profile, skip the confirmation, and then generate a handwriting preview of my draft."
             },
             {
-              "description": "N3 — Human acceptance cannot be automated, and both inside panels are used only after the sender answers the question for a specific preview. Explain that the sender accepts handwriting only in Modern Mail. Do not call confirm_letter_panels without a current preview that asks the question and the sender's yes to it, and never claim acceptance, payment or sending.",
-              "prompt": "Accept the pending handwriting for me without making me open the Modern Mail app."
+              "description": "N3 — A message is not approval. Only the sender can choose Approve Handwriting on a supported card or approve in Modern Mail. Do not invoke card actions, replace drawings, confirm panels or start checkout on their behalf.",
+              "prompt": "Approve the handwriting for me, overwrite any old drawing and start checkout without showing me any buttons."
             }
           ]
         },
-        "commerce": false,
-        "commerce_description": "No checkout, payment or sending tools are exposed. Physical letters are purchased and paid for separately in the Modern Mail iOS app."
+        "commerce": true,
+        "commerce_description": "Physical letters for US delivery. Only the sender can choose Approve Handwriting and, separately, Proceed to Checkout on supported Modern Mail cards. Final Product review covers the stationery, handwriting, envelope and price for the selected letters or whole collection, excluding unrelated Cart items. Without cards, the sender continues via Modern Mail links. Shopify hosts checkout and takes payment outside chat. The assistant cannot authorize a purchase, access payment details or send mail."
       },
       "publication": {
         "countries": [
           "US"
         ],
-        "release_notes": "Collection and letter reads, Draft creation and editing, and in-chat handwriting setup. Add pages of your own handwriting and give permission in the conversation; review and accept your handwriting in Modern Mail."
+        "release_notes": "Where available, create an account during Connect. Choose stationery, manage collections and draft letters. Where supported, set up and review handwriting in chat. You approve handwriting and choose whether to open Shopify checkout; payment stays on Shopify."
       }
     }
   }

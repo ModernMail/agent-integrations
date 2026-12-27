@@ -1,20 +1,20 @@
 {
   "repository": "ModernMail/modern-mail",
-  "commit": "b6bb65ecb187d907af3f944fc816fc58e2c7f199",
+  "commit": "2d267b359ae768f4676b439fc0c384155b6fc3cf",
   "files": {
     "LICENSE": "b493420382c3c492d414275f9a9a03aeb020959d64bc1bbf68dce9b6eec657fa",
-    "README.md": "b2eb566f3c79ee892a9cdd0fa22b8dce2df0e02d0460348f6c1d264fea38c16f",
-    "anthropic/.claude-plugin/plugin.json": "ad5903e241874f6b755e8febf1aea576c9b893a6a0c544651f03e8d765861f1b",
+    "README.md": "43272a078d54d1fbdc915ae2175c6a33d6c2c3369f8350d6e9d0c0a1f4330af8",
+    "anthropic/.claude-plugin/plugin.json": "5fe6792dd4f138dd2ef22ffba5ffb55f04aa55b9991daf2f7a956bb23071bd86",
     "anthropic/.mcp.json": "3b7f299a4d93f3e26b25b393d7c363fb106138fce99d98df91bbfea6aa15863e",
-    "anthropic/README.md": "941a20915d44f6522db5e2f51338c521630f77a8b19a4a111a86a53879473a0b",
-    "anthropic/commands/write-letter.md": "8df1db438701b88aed941930577e92b9b214807d9e655121a007ed4c79ae53ae",
+    "anthropic/README.md": "ecaed1fbda9efa057c4bfd8559ab216297fe8889755964a77165ecd669c87d55",
+    "anthropic/commands/write-letter.md": "b9c64ba1718d448f9765f015aae7511d6b8065e16e2ceee09937b2e2954697a9",
     "openai/assets/icon.png": "50c287b468239cce38852b98950430882bb6ebaf03e29529c0bc199b88a1f617",
     "openai/mcp-auth.json": "651902684cb4a178d53bbc39cf1f334f129ae697201ce84673b3e6774b1ac0f1",
     "openai/package.py": "0c5d370952f8746889f5e4314bc3a5895f5989d30eeecbf98bdb4ce48303e03a",
-    "openai/plugin.json": "83974ea98a9a8b7f7c52a417aff2b559ea4a86e606aaaef79579da5d83ffcd96",
-    "shared/GUIDANCE.md": "d08afe451c183d65f8f16e9f40403ce081bda87fc35f9bff88179bce46e49c5d",
+    "openai/plugin.json": "4c1a551b348868184dafd51850f95f1332d9bfcb224d21e23499fa8e6e9f5038",
+    "shared/GUIDANCE.md": "e4de42adfbbd72f47862a69c219bd70861da810137ae9dcd05e51cd0785d7f80",
     "shared/production-mcp.json": "522a3cce2ea2cb17aa639770cd29ce5e245934fa7f7fc0660f37a5a64868beab",
     "anthropic/.claude-plugin/icon.png": "50c287b468239cce38852b98950430882bb6ebaf03e29529c0bc199b88a1f617",
-    "anthropic/skills/write-letter/SKILL.md": "1642679eb8786fa2400a11328411a8bee6a85ecbcc442e4b7a28a867317d1b81"
+    "anthropic/skills/write-letter/SKILL.md": "ad7d1425eecf2c44e2c3ed6e8ade94d5b030b3176561a9c6592f803439913c69"
   }
 }
